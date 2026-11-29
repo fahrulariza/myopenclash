@@ -18,6 +18,8 @@ payload:
   - DOMAIN,photos.fife.usercontent.google.com
   - DOMAIN-SUFFIX,googleusercontent.com
   - DOMAIN-SUFFIX,takeout-download-drive.usercontent.google.com
+  - DOMAIN-SUFFIX,photos.googleapis.com
+  - DOMAIN,photos.googleapis.com
 
 # Dropbox
   - DOMAIN,www.dropbox.com
