@@ -1,8 +1,6 @@
 payload:
 
   - DOMAIN-SUFFIX,lastwargame.com
-  - DOMAIN-SUFFIX,lastwarapp.com
-  - DOMAIN-SUFFIX,lastwarapp.net
   - DOMAIN-SUFFIX,lastwar.com
   - DOMAIN-SUFFIX,lastwardev.aihelp.net
   - DOMAIN-SUFFIX,lastwar-cdn.akamaized.net
