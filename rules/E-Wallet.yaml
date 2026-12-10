@@ -74,6 +74,9 @@ payload:
 - DOMAIN-SUFFIX,taxsee.id
 - DOMAIN-SUFFIX,taximaxim.com
 - DOMAIN-SUFFIX,cinepolis.co.id
+- DOMAIN-SUFFIX,pegadaian.co.id
+- DOMAIN-SUFFIX,pegadaiansyariah.co.id
+- DOMAIN-SUFFIX,mifx.com
 
 #============================================================
 - DOMAIN-SUFFIX,myim3api1.ioh.co.id
