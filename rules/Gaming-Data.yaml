@@ -11,6 +11,7 @@ payload:
 - DOMAIN-SUFFIX,re-volt.gitlab.io
 - DOMAIN-SUFFIX,distribute.re-volt.io
 
+- DOMAIN-SUFFIX,lastwarapp.net
 # > Supercell
 - DOMAIN-SUFFIX,supercell.com
 - DOMAIN-SUFFIX,supercell.helpshift.com
