@@ -12,6 +12,7 @@ payload:
 - DOMAIN-SUFFIX,distribute.re-volt.io
 
 - DOMAIN-SUFFIX,lastwarapp.net
+- DOMAIN-SUFFIX,te-receiver.lastwar.com
 # > Supercell
 - DOMAIN-SUFFIX,supercell.com
 - DOMAIN-SUFFIX,supercell.helpshift.com
