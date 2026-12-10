@@ -69,6 +69,10 @@ payload:
 - DOMAIN-KEYWORD,duitku
 - DOMAIN-KEYWORD,faspay
 
+- DOMAIN-SUFFIX,grabtaxi.com
+- DOMAIN-SUFFIX,grab.com
+- DOMAIN-SUFFIX,taxsee.id
+- DOMAIN-SUFFIX,taximaxim.com
 
 #============================================================
 - DOMAIN-SUFFIX,myim3api1.ioh.co.id
