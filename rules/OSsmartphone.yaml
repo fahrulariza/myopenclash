@@ -1,5 +1,6 @@
 payload:
 
+  - DOMAIN-SUFFIX,familylink.google.com
   - DOMAIN,dxb1431.github.io
   - DOMAIN-SUFFIX,dxb1431.github.io
   - DOMAIN-SUFFIX,pangle.io
